@@ -7,6 +7,7 @@ Plans and decision records. Code-level docs stay in `docs/` in the repository; t
 - [[Roadmap]]: milestones on `main` towards a usable release.
 - [[Async Plan]]: what the experimental `async` branch needs, phase by phase, with decisions.
 - [[Async Analysis 2026-10-03]]: the full analysis behind the async plan (evidence with file:line).
+- [[Feature Ideas 2026-10-03]]: ranked candidates for new features; issues have no milestone yet.
 
 ## Where work is tracked
 

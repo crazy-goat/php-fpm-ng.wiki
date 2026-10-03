@@ -13,7 +13,7 @@ Deployment target: the gateway pool mostly runs behind a reverse proxy, sometime
 | v0.17.0 | Operations: sd_notify, readiness, listener handoff, connection caps, metrics | #643, #646, #661, #686, #644, #642, #629, #667, #668, #692, #671, #683, #727, #734, #706, #652 |
 | v0.18.0 | Gateway and static-file features | #658, #659, #651, #650, #649, #648, #628, #736 |
 | v0.19.0 | Distribution and measurement | #653, #647, #656, #719, #657, #254 |
-| backlog | Not planned yet (no milestone) | decisions #662, #663, #722-#726; #654 (after #664 conditions, v0.18.0 at the earliest), #655, #660; chores/docs/tests #580, #585, #632, #675, #699, #700, #702, #707, #720, #739, #740, #741 |
+| backlog | Not planned yet (no milestone) | decisions #722-#726 (reconsider later); #654 (after #664 conditions, v0.18.0 at the earliest), #655, #660; chores/docs/tests #580, #585, #632, #675, #699, #700, #702, #707, #720, #739, #740, #741 |
 
 ## Decisions
 
@@ -27,3 +27,4 @@ Deployment target: the gateway pool mostly runs behind a reverse proxy, sometime
 - 2026-10-03: async synced with main (#620, PR #708); v0.14.0 released. New: competitor gap analysis ([[Competitor-Gap-2026-10-03]]); reconsideration issues #722-#726, crash backoff #727, `php-fpm-ng serve` #728 in v0.15.0 (default gateway -> fastcgi, `--direct`, `--worker`).
 - 2026-10-03: triage after v0.14.0: 5 bugs to v0.16.0, 4 to v0.17.0, #717 to async; new milestones v0.18.0 (gateway/static features) and v0.19.0 (distribution/measurement); decisions and low-priority chores stay in backlog.
 - 2026-10-03: #657 TLS leave-beta pass stays in v0.19.0; prerequisite #254 (ACME staging on a real domain, owner has one) moves to v0.19.0.
+- 2026-10-03: #628 filter underscore headers in getallheaders() too (v0.18.0); #647 official ghcr.io images, yes (v0.19.0); #662 and #663 closed, decisions recorded, implementation in #648 and #660.

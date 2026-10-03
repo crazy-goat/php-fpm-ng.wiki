@@ -8,7 +8,7 @@ Deployment target: the gateway pool mostly runs behind a reverse proxy, sometime
 |---|---|---|
 | v0.13.0 (released 2026-10-03, [notes](https://github.com/crazy-goat/php-fpm-ng/releases/tag/v0.13.0)) | Minimal php-src patches, gateway hardening, CI and packaging | Patch removal (#589, #590, #591, #592, #575); gateway fixes (#594, #595, #533, #534, #593, #537); flaky tests and CI (#567, #527, #544, #569); package license text (#581); #561; package gate pins skips by name (#678) |
 | v0.14.0 (released 2026-10-03, [notes](https://github.com/crazy-goat/php-fpm-ng/releases/tag/v0.14.0)) | Backpressure, docs truth, framework coverage, fd-exhaustion safety | #596 (#688 closed as solved by it; default `http.response_buffer = 1M` kept by owner decision), #687, #601, #602, #645, #639, #665, #676, #586, #584, #583, #545, #398, #674, #695 |
-| v0.15.0 | Packaging, `php-fpm-ng serve` | #425, #429, #430, #431, #728; package gate debugging #669, #679; flaky test #743 |
+| v0.15.0 | Packaging, `php-fpm-ng serve` ([[plan|v0.15.0-Plan]]) | #425, #429, #430, #431, #728; package gate debugging #669, #679; flaky test #743 |
 | v0.16.0 | Gateway graceful drain, correct failure responses, safe reload, selective-reload fixes | #641 (headline), #630, #604, #605, #636, #637, #635, #681, #638, #640, #631, #690, #691, #625, #735, #729, #716, #705, #738 |
 | v0.17.0 | Operations: sd_notify, readiness, listener handoff, connection caps, metrics | #643, #646, #661, #686, #644, #642, #629, #667, #668, #692, #671, #683, #727, #734, #706, #652 |
 | v0.18.0 | Gateway and static-file features | #658, #659, #651, #650, #649, #648, #628, #736 |
